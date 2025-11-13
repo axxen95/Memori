@@ -1,0 +1,19 @@
+# 주식 분석 도구 필수 패키지
+# Stock Analysis Tools Requirements
+
+# Core dependencies
+yfinance>=0.2.32          # Yahoo Finance API for stock data
+pandas>=2.0.0             # Data manipulation and analysis
+numpy>=1.24.0             # Numerical computing
+
+# For AI Agent (stock_analysis_agent.py)
+memorisdk>=0.1.0          # Memori SDK for persistent memory
+openai>=1.0.0             # OpenAI API client
+
+# Optional: For visualization (if you want to add charts)
+matplotlib>=3.7.0         # Plotting library
+# plotly>=5.14.0          # Interactive charts (optional)
+
+# Optional: For advanced analysis
+# ta-lib>=0.4.0           # Technical Analysis Library (requires separate installation)
+# scikit-learn>=1.3.0     # Machine learning (for predictive models)
